@@ -1,0 +1,2 @@
+-r ../examples/requirements.txt
+imageio-ffmpeg>=0.6,<0.7

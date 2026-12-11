@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a1218" />
+    <title>GTA Preview · 实时三维实验台</title>
+  </head>
+  <body>
+    <canvas id="viewport" aria-label="机器人实时三维预览，可拖拽观察并滚轮缩放"></canvas>
+    <section id="chase-view" aria-label="追尾视频" hidden>
+      <canvas id="chase-video" aria-label="追尾视频画面" hidden></canvas>
+      <div id="chase-empty">
+        <strong>等待追尾画面</strong>
+        <span>启动模型、文件回放或内置模拟</span>
+      </div>
+      <div id="chase-status" class="chase-status" hidden>
+        <strong id="chase-source"></strong>
+        <span id="chase-detail"></span>
+      </div>
+    </section>
+    <div id="hud"></div>
+    <nav id="preview-modes" aria-label="预览模式">
+      <button id="show-scene" type="button" aria-controls="viewport" aria-pressed="true">三维场景</button>
+      <button id="show-chase" type="button" aria-controls="chase-view" aria-pressed="false">追尾视频</button>
+    </nav>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

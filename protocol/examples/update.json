@@ -1,0 +1,15 @@
+{
+  "type": "update",
+  "version": 1,
+  "timestamp_ms": 1795680000000,
+  "pose": { "position": [1, 2, 0.32], "orientation": [0, 0, 0, 1] },
+  "status": { "speed_mps": 1.2, "battery_percent": 90, "mode": "external" },
+  "joints": [0, 0.8, -1.6, 0, 0.8, -1.6, 0, 0.8, -1.6, 0, 0.8, -1.6],
+  "point_cloud": { "points": [[0, 0, 0], [1, 2, 0.1], [2, 2, 1]], "colors": [[0, 1, 0.7], [0, 1, 0.7], [1, 0.5, 0.2]] },
+  "mesh": { "vertices": [[0, 0, 0.01], [1, 0, 0.01], [0, 1, 0.01]], "indices": [0, 1, 2] },
+  "path": [[0, 0, 0.04], [1, 1, 0.04], [1, 2, 0.04]],
+  "markers": [
+    { "kind": "box", "id": "obstacle-1", "pose": { "position": [3, 2, 0.5], "orientation": [0, 0, 0, 1] }, "size": [1, 2, 1], "color": [1, 0.5, 0.2] },
+    { "kind": "target", "id": "goal", "position": [4, 2, 0.1], "radius": 0.3, "color": [0.5, 1, 0.3] }
+  ]
+}

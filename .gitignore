@@ -1,0 +1,8 @@
+backend/target/
+frontend/node_modules/
+frontend/dist/
+artifacts/
+__pycache__/
+.venv/
+.DS_Store
+*.log

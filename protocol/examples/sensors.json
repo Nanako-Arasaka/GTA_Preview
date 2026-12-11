@@ -1,0 +1,47 @@
+[
+  {
+    "sensor_id": "cam_front_rgbd",
+    "extrinsics": { "position": [0.29, 0.0, 0.075], "orientation": [0, 0.10452846, 0, 0.9945219] },
+    "model": {
+      "type": "rgbd",
+      "intrinsics": { "width": 80, "height": 48, "fx": 52, "fy": 52, "cx": 39.5, "cy": 23.5 },
+      "near_m": 0.25, "far_m": 8
+    }
+  },
+  {
+    "sensor_id": "lidar_front_l1",
+    "extrinsics": { "position": [0.32, 0.0, 0.11], "orientation": [0, 0, 0, 1] },
+    "model": {
+      "type": "lidar",
+      "azimuth_deg": [-180, 180], "elevation_deg": [-45, 45],
+      "near_m": 0.1, "far_m": 12
+    }
+  },
+  {
+    "sensor_id": "cam_left",
+    "extrinsics": { "position": [0.08, 0.12, 0.075], "orientation": [0, 0, 0.70710678, 0.70710678] },
+    "model": {
+      "type": "rgb",
+      "intrinsics": { "width": 80, "height": 48, "fx": 47, "fy": 47, "cx": 39.5, "cy": 23.5 },
+      "near_m": 0.2, "far_m": 10
+    }
+  },
+  {
+    "sensor_id": "cam_right",
+    "extrinsics": { "position": [0.08, -0.12, 0.075], "orientation": [0, 0, -0.70710678, 0.70710678] },
+    "model": {
+      "type": "rgb",
+      "intrinsics": { "width": 80, "height": 48, "fx": 47, "fy": 47, "cx": 39.5, "cy": 23.5 },
+      "near_m": 0.2, "far_m": 10
+    }
+  },
+  {
+    "sensor_id": "cam_rear",
+    "extrinsics": { "position": [-0.24, 0.0, 0.075], "orientation": [0, 0, 1, 0] },
+    "model": {
+      "type": "rgb",
+      "intrinsics": { "width": 80, "height": 48, "fx": 47, "fy": 47, "cx": 39.5, "cy": 23.5 },
+      "near_m": 0.2, "far_m": 10
+    }
+  }
+]
